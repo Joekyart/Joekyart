@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi there 
 
-<!--
-**Joekyart/Joekyart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Aneke Jonathan, a full-stack web developer passionate about building beautiful, responsive, and high-performance web applications.
 
-Here are some ideas to get you started:
+### 💼 Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Custom Websites
+- E-Commerce Solutions
+- Frontend Development
+- Backend Development
+- Website Optimization
+
+DM me lets build.
